@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inventory_Lot__c</fullName>
+    <label>Inventory Lot</label>
+    <type>Lookup</type>
+    <referenceTo>Inventory_Lot__c</referenceTo>
+    <relationshipName>Wholesale_Orders</relationshipName>
+    <relationshipLabel>Wholesale Orders</relationshipLabel>
+</CustomField>

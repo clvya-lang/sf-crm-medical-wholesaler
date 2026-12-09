@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Medical_Product__c",
+        "referenceId": "Medical_Product__cRef1"
+      },
+      "Name": "Sterile Surgical Gloves (Case)",
+      "SKU_Code__c": "MED-GLV-100",
+      "FDA_Class__c": "Class I",
+      "Cold_Chain_Required__c": false,
+      "Unit_Wholesale_Price__c": 85.0
+    },
+    {
+      "attributes": {
+        "type": "Medical_Product__c",
+        "referenceId": "Medical_Product__cRef2"
+      },
+      "Name": "Biologic Diagnostic Reagent Kit",
+      "SKU_Code__c": "MED-BIO-902",
+      "FDA_Class__c": "Class II",
+      "Cold_Chain_Required__c": true,
+      "Unit_Wholesale_Price__c": 420.0
+    }
+  ]
+}

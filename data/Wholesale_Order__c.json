@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Wholesale_Order__c",
+        "referenceId": "Wholesale_Order__cRef1"
+      },
+      "Name": "WO-2026-1001",
+      "Inventory_Lot__c": "@Inventory_Lot__cRef1",
+      "Order_Status__c": "Shipped",
+      "Order_Total__c": 4250.0,
+      "Temp_Log_Verified__c": true
+    }
+  ]
+}

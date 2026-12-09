@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Inventory_Lot__c",
+        "referenceId": "Inventory_Lot__cRef1"
+      },
+      "Name": "LOT-2026-A1",
+      "Medical_Product__c": "@Medical_Product__cRef1",
+      "Lot_Number__c": "L884920A",
+      "Quantity_On_Hand__c": 500,
+      "Expiration_Date__c": "2028-05-01",
+      "Recall_Flag__c": false
+    },
+    {
+      "attributes": {
+        "type": "Inventory_Lot__c",
+        "referenceId": "Inventory_Lot__cRef2"
+      },
+      "Name": "LOT-2026-B2",
+      "Medical_Product__c": "@Medical_Product__cRef2",
+      "Lot_Number__c": "L993104C",
+      "Quantity_On_Hand__c": 120,
+      "Expiration_Date__c": "2027-09-15",
+      "Recall_Flag__c": false
+    }
+  ]
+}

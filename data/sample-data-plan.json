@@ -1,0 +1,26 @@
+[
+  {
+    "sobject": "Medical_Product__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Medical_Product__c.json"
+    ]
+  },
+  {
+    "sobject": "Inventory_Lot__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Inventory_Lot__c.json"
+    ]
+  },
+  {
+    "sobject": "Wholesale_Order__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Wholesale_Order__c.json"
+    ]
+  }
+]
